@@ -1,15 +1,12 @@
 import 'package:material_ui/material_ui.dart'; // implementa clases, funciones y componentes que contiene tu archivo Dart
 import 'package:flutter_application_1/presentation/screens/counter/counter_screen.dart'; // Importamos la clase creada
 
-void main()
-{
-  runApp(MyApp());
-}
+void main() => runApp(const MyApp());
 
-class MyApp extends StatelessWidget
-{
+// Poniendo mateapp nos generara este código automaticamente
+class MyApp extends StatelessWidget {
   const MyApp({super.key});
-  
+
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
@@ -23,6 +20,29 @@ class MyApp extends StatelessWidget
     );
   }
 
+}
+
+/* @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Material App',
+      home: Scaffold(
+        appBar: AppBar(
+          title: const Text('Material App Bar'),
+        ),
+        body: Column(
+          mainAxisAlignment: MainAxisAlignment.center, 
+          children: [
+            Row(
+              children: const [
+                Expanded(child: Text("Hola", style: TextStyle(fontSize: 20),))
+              ],
+            )
+          ],
+        ),
+      ),
+    );
+  } */
   /*
   @override
   Widget build(BuildContext context) {
@@ -49,4 +69,3 @@ class MyApp extends StatelessWidget
     );
   }
   */
-}
