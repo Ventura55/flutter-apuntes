@@ -19,7 +19,7 @@ class MyApp extends StatelessWidget
         //colorScheme: Colors.red
         colorSchemeSeed: Colors.red // Toda la paleta de colores se basa en el rojo
       ),
-      home: CounterScreen() //Llama a la clase del archivo counter_screen que se importa anteriormente
+      home: CounterFunctionsScreen() //Llama a la clase del archivo counter_screen que se importa anteriormente
     );
   }
 
